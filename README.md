@@ -1,5 +1,7 @@
 # 📝 Daily Notes App
 
+![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A simple web application to record daily activities, featuring add and delete functions. Built with PHP and MySQL.
 
 ## 🔧 Features
@@ -27,3 +29,9 @@ A simple web application to record daily activities, featuring add and delete fu
 ├── database.sql    → SQL file to create the database and table
 ├── style.css       → Stylesheet for the user interface
 
+
+## 📚 Learning Note
+> ⚠️ This project was created as part of my learning journey in web development. Some parts were built with guidance from AI tools to help me understand PHP and MySQL better.
+
+## 📄 License
+This project uses the MIT License.
